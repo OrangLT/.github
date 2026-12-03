@@ -10,4 +10,6 @@ Welcome to Oranges github! <img src="https://github.com/user-attachments/assets/
 ### 🦦 What we do currently ?
 We are currently maintaining and building something new from existing things on this organization, and also on OrangStudio we create professional projects and then run them! Also this org is more foss and hobby based.
 
+### If you want to go back to OrangStudio repos: [github.com/Orang-Studio](https://github.com/Orang-Studio)
+
 <p align="center">
